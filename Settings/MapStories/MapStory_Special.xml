@@ -1,0 +1,69 @@
+﻿<Stories><List>
+		
+		
+
+	<Story Name="Story_RFSDD"  Parent="BaseFillingStory">
+		<DisplayName>动态难度设置</DisplayName>
+		<Desc>可以在这里设置动态难度全局系数。</Desc>
+		<Selections>
+			<li>
+				<Display>加100%</Display> 
+				<OKResult>
+				local dd = world:GetWorldFlag(6402)
+				world:SetWorldFlag(6402,dd+100)
+				local df = world:GetWorldFlag(6401)+world:GetWorldFlag(6402)
+				local ud = world:GetWorldFlag(6403)*100 + 200
+				me:AddMsg("当前难度系数为"..df.."%");
+				me:AddMsg("当前难度系数上限为"..ud.."%");
+				me:TriggerStory("Story_RFSDD");
+				</OKResult>
+			</li>
+			<li>
+				<Display>加10%</Display> 
+				<OKResult>
+				local dd = world:GetWorldFlag(6402)
+				world:SetWorldFlag(6402,dd+10)
+				local df = world:GetWorldFlag(6401)+world:GetWorldFlag(6402)
+				local ud = world:GetWorldFlag(6403)*100 + 200
+				me:AddMsg("当前难度系数为"..df.."%");
+				me:AddMsg("当前难度系数上限为"..ud.."%");
+				me:TriggerStory("Story_RFSDD");
+				</OKResult>
+			</li>
+			<li>
+				<Display>减100%</Display> 
+				<OKResult>
+				local dd = world:GetWorldFlag(6402)
+				world:SetWorldFlag(6402,dd-100)
+				local df = world:GetWorldFlag(6401)+world:GetWorldFlag(6402)
+				local ud = world:GetWorldFlag(6403)*100 + 200
+				me:AddMsg("当前难度系数为"..df.."%");
+				me:AddMsg("当前难度系数上限为"..ud.."%");
+				me:TriggerStory("Story_RFSDD");
+				</OKResult>
+			</li>
+			<li>
+				<Display>减10%</Display> 
+				<OKResult>
+				local dd = world:GetWorldFlag(6402)
+				world:SetWorldFlag(6402,dd-10)
+				local df = world:GetWorldFlag(6401)+world:GetWorldFlag(6402)
+				local ud = world:GetWorldFlag(6403)*100 + 200
+				me:AddMsg("当前难度系数为"..df.."%");
+				me:AddMsg("当前难度系数上限为"..ud.."%");
+				me:TriggerStory("Story_RFSDD");
+				</OKResult>
+			</li>
+			<li>
+				<Display>离开</Display> 
+				<OKResult>
+				local df = world:GetWorldFlag(6401)+world:GetWorldFlag(6402)
+				local ud = world:GetWorldFlag(6403)*100 + 200
+				me:AddMsg("当前难度系数为"..df.."%");
+				me:AddMsg("当前难度系数上限为"..ud.."%");
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+</List></Stories>

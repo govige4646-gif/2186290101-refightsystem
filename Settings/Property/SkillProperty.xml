@@ -1,0 +1,64 @@
+﻿<Properties><List>	
+		
+	<Property Name="RFS_SK_Fabao">
+		<DisplayName>法宝技能等级额外上限</DisplayName>
+		<ShowInUI>0</ShowInUI>	
+		<GenerateRandom>0</GenerateRandom>	
+		<SupportCustom>1</SupportCustom>
+	
+		<MinValue>-100</MinValue> 
+		<MaxValue>999</MaxValue>
+		<BaseValue>0</BaseValue>
+	</Property>
+	<Property Name="RFS_SK_FightSkill">
+		<DisplayName>法术技能等级额外上限</DisplayName>
+		<ShowInUI>0</ShowInUI>	
+		<GenerateRandom>0</GenerateRandom>	
+		<SupportCustom>1</SupportCustom>
+	
+		<MinValue>-100</MinValue> 
+		<MaxValue>999</MaxValue>
+		<BaseValue>0</BaseValue>
+	</Property>
+	<Property Name="RFS_SK_Barrier">
+		<DisplayName>护盾技能等级额外上限</DisplayName>
+		<ShowInUI>0</ShowInUI>	
+		<GenerateRandom>0</GenerateRandom>	
+		<SupportCustom>1</SupportCustom>
+	
+		<MinValue>-100</MinValue> 
+		<MaxValue>999</MaxValue>
+		<BaseValue>0</BaseValue>
+	</Property>
+	<Property Name="RFS_SK_Medicine">
+		<DisplayName>炼丹技能等级额外上限</DisplayName>
+		<ShowInUI>0</ShowInUI>	
+		<GenerateRandom>0</GenerateRandom>	
+		<SupportCustom>1</SupportCustom>
+	
+		<MinValue>-100</MinValue> 
+		<MaxValue>999</MaxValue>
+		<BaseValue>0</BaseValue>
+	</Property>
+	<Property Name="RFS_SK_Manual">
+		<DisplayName>炼器技能等级额外上限</DisplayName>
+		<ShowInUI>0</ShowInUI>	
+		<GenerateRandom>0</GenerateRandom>	
+		<SupportCustom>1</SupportCustom>
+	
+		<MinValue>-100</MinValue> 
+		<MaxValue>999</MaxValue>
+		<BaseValue>0</BaseValue>
+	</Property>
+	<Property Name="RFS_SK_Zhen">
+		<DisplayName>阵法技能等级额外上限</DisplayName>
+		<ShowInUI>0</ShowInUI>	
+		<GenerateRandom>0</GenerateRandom>	
+		<SupportCustom>1</SupportCustom>
+	
+		<MinValue>-100</MinValue> 
+		<MaxValue>999</MaxValue>
+		<BaseValue>0</BaseValue>
+	</Property>	
+	
+</List></Properties>

@@ -1,0 +1,124 @@
+﻿<SkillTree><List>	
+
+	<Node Name="NMM_RFS_1" Gong="Gong_1_Shui">
+		<Esoterica>NMM_DSkill_1</Esoterica>
+		<DisplayName>寒光玄月劲</DisplayName>
+		<Level>God2</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="NMM_RFS_2" Gong="Gong_10_Huo">
+		<Esoterica>NMM_DSkill_2</Esoterica>
+		<DisplayName>九阳耀天陨</DisplayName>
+		<Level>God2</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="NMM_RFS_3" Gong="Gong_9_Mu">
+		<Esoterica>NMM_DSkill_3</Esoterica>
+		<DisplayName>天枯灭灵诀</DisplayName>
+		<Level>God2</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="NMM_RFS_4" Gong="Gong_8_Jin">
+		<Esoterica>NMM_DSkill_4</Esoterica>
+		<DisplayName>星辰落白劫</DisplayName>
+		<Level>God2</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="NMM_RFS_5" Gong="Gong_11_Tu">
+		<Esoterica>NMM_DSkill_5</Esoterica>
+		<DisplayName>坤元剑气</DisplayName>
+		<Level>God2</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="NMM_RFS_6" Gong="Gong_5_Tu">
+		<Esoterica>NMM_DSkill_6</Esoterica>
+		<DisplayName>逆天</DisplayName>
+		<Level>God2</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="NMM_RFS_7" Gong="Gong_6_Huo">
+		<Esoterica>NMM_DSkill_7</Esoterica>
+		<DisplayName>丹噬</DisplayName>
+		<Level>God2</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="NMM_RFS_8" Gong="Gong_2_Mu">
+		<Esoterica>NMM_DSkill_8</Esoterica>
+		<DisplayName>八卦炉火</DisplayName>
+		<Level>God2</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="NMM_RFS_9" Gong="Gong_12_None">
+		<Esoterica>NMM_DSkill_9</Esoterica>
+		<DisplayName>风云变</DisplayName>
+		<Level>God2</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="NMM_ST1" Gong="Gong_4_None">
+		<Esoterica>NMM_TYWX</Esoterica>
+		<DisplayName>天衍五行</DisplayName>
+		<Level>Dan1</Level>
+		<Index>10</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="NMM_ST2" Gong="Gong_4_None">
+		<Esoterica>NMM_DNHF</Esoterica>
+		<DisplayName>大能护法</DisplayName>
+		<Level>Dan1</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+</List></SkillTree> 

@@ -1,0 +1,12 @@
+﻿<DamageDefs><List>
+	<Damage Name="RFS_KL">
+		<DisplayName>本命受损</DisplayName>
+		<TreatConstant>0</TreatConstant>
+		<ValueMin>0</ValueMin>
+		<ValueMax>1</ValueMax>
+		<Pain>0</Pain>
+		<Trend>-0.01</Trend>
+		<Previous></Previous>
+		<Next></Next>
+	</Damage>
+</List></DamageDefs>

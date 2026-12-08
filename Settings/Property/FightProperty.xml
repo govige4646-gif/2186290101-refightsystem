@@ -1,0 +1,419 @@
+﻿<Properties><List>	
+		
+	<Property Name="LsLingMaxValue">
+		<MathProperty>
+			<Value>
+				<Expression>LingShouQiGan^2*300+20000+LsFat*500000</Expression>
+			</Value>
+		</MathProperty>
+		<MaxValue>100000000</MaxValue>
+	</Property>
+
+	<Property Name="GodCity_MaxResident">
+		<DisplayName>神民上限</DisplayName>
+		<Desc>神道修行者所能接受的信徒上限。</Desc>
+		<PropertyType>God</PropertyType>
+		<FunctionKind>修炼属性</FunctionKind>
+		<SupportCustom>1</SupportCustom>
+		<BaseValue>1000</BaseValue>
+		<MaxValue>99999999</MaxValue>
+		<MinValue>1</MinValue> 
+	</Property>
+
+
+	<Property Name="NpcFight_BaseDodgeChance">
+		<DisplayName>战斗闪避</DisplayName>
+		<DisplayValue>{0:P}</DisplayValue>
+		<Desc>炼体者直接闪避攻击的几率。</Desc>
+		<PropertyType>Body</PropertyType>
+		<FunctionKind>战斗属性</FunctionKind>
+		<ShowInUI>1</ShowInUI>	
+		<GenerateRandom>1</GenerateRandom>	
+	
+		<BaseValue>1</BaseValue>
+		<MaxValue>1.999</MaxValue> 
+		<MinValue>0.01</MinValue> 
+		
+		<Functions>
+			<li Name="Movement" Weight="0.5"/>
+			<li Name="Feeling" Weight="0.5"/>
+		</Functions>
+		
+		<Skills>
+			<li Name="Fight" Weight="1" Base="0.05" Addion="0.01"/>
+		</Skills>
+		
+		<Properties>
+			<li Name="ConsciousnessEfficiency" Weight="1"/>
+		</Properties>
+	</Property>
+
+	<Property Name="NpcFight_FabaoLingRecoverK">
+		<DisplayName>法宝回灵倍率</DisplayName>
+		<DisplayValue>{0:N2}</DisplayValue>
+		<Desc>法宝从角色身上吸取灵气回灵的倍率。</Desc>	
+		<PropertyType>Dan|God</PropertyType>
+		<FunctionKind>战斗属性</FunctionKind>
+		<SupportCustom>1</SupportCustom>
+    
+    	<PracticeStage Base="1" Addion="0.1" />
+		<Properties>
+			<li Name="NpcFight_ShieldConversionRateAddP" Weight="0.05"/>
+		</Properties>
+	
+		<ShowInUI>1</ShowInUI>	
+		<GenerateRandom>0</GenerateRandom>	
+		<BaseValue>2</BaseValue>
+		<MinValue>1</MinValue>
+	</Property>
+	
+	<Property Name="NpcFight_FabaoPowerAddP">
+		<DisplayName>法宝威力加成</DisplayName>
+		<DisplayValue>{0:P}</DisplayValue>
+		<Desc>法宝造成伤害的能力。</Desc>
+		<PropertyType>Dan|God</PropertyType>
+		<FunctionKind>战斗属性</FunctionKind>
+		<ShowInUI>1</ShowInUI>	
+		<GenerateRandom>0</GenerateRandom>	
+		<SupportCustom>1</SupportCustom>
+	
+		<BaseValue>0.5</BaseValue>
+		<MinValue>0.001</MinValue> 
+		
+		<Skills>
+			<li Name="Fabao" Weight="0.75" Base="1" Addion="0.12"/>
+			<li Name="FightSkill" Weight="0.75" Base="1" Addion="-0.07"/>
+			<li Name="Fight" Weight="0.25" Base="1" Addion="0.1"/>
+		</Skills>
+	</Property>
+	<Property Name="NpcFight_FabaoCoolDownAddP">
+		<DisplayName>法宝攻击间隔加成</DisplayName>
+		<DisplayValue>{0:P}</DisplayValue>
+		<Desc>法宝发动攻击的最小间隔。</Desc>
+		<PropertyType>Dan|God</PropertyType>
+		<FunctionKind>战斗属性</FunctionKind>
+		<ShowInUI>1</ShowInUI>	
+		<GenerateRandom>0</GenerateRandom>	
+	
+		<BaseValue>2</BaseValue>
+		<MinValue>-0.6</MinValue> 
+		
+		<Skills>
+			<li Name="Fabao" Weight="0.5" Base="1.3" Addion="-0.03"/>
+			<li Name="Fight" Weight="0.5" Base="1.3" Addion="-0.03"/>
+		</Skills>
+		<AddValue>-1</AddValue>
+	</Property>
+		
+	<Property Name="NpcFight_SpellPowerAddP">
+		<DisplayName>术法威力加成</DisplayName>
+		<DisplayValue>{0:P}</DisplayValue>
+		<Desc>释放伤害或恢复类术法时，术法的效果大小。</Desc>
+		<PropertyType>Dan|God</PropertyType>
+		<FunctionKind>战斗属性</FunctionKind>
+		<ShowInUI>1</ShowInUI>	
+		<GenerateRandom>0</GenerateRandom>	
+		<SupportCustom>1</SupportCustom>
+	
+		<BaseValue>0.5</BaseValue>
+		<MinValue>0.001</MinValue> 
+		<Skills>
+			<li Name="Barrier" Weight="0.75" Base="1" Addion="-0.05"/>
+			<li Name="FightSkill" Weight="0.75" Base="1" Addion="0.15"/>
+			<li Name="Fight" Weight="0.25" Base="1" Addion="0.1"/>
+		</Skills>
+	</Property>
+
+	<Property Name="NpcFight_ShieldConversionRate">
+		<DisplayName>护盾强度加值</DisplayName>
+		<DisplayValue>{0:N3}点伤害/灵气</DisplayValue>
+		<Desc>遭受攻击时，灵气护盾每点灵气抵挡伤害的加值。</Desc>
+		<PropertyType>Dan|God</PropertyType>
+		<FunctionKind>战斗属性</FunctionKind>
+		<ShowInUI>1</ShowInUI>	
+		<GenerateRandom>0</GenerateRandom>	
+		<SupportCustom>1</SupportCustom>
+	
+		<BaseValue>0.1</BaseValue>
+		<MinValue>0.01</MinValue> 
+		<Skills>
+			<li Name="Barrier" Weight="0.75" Base="1" Addion="0.1"/>
+			<li Name="Fabao" Weight="0.75" Base="1" Addion="-0.05"/>
+			<li Name="Fight" Weight="0.25" Base="1" Addion="0.05"/>
+		</Skills>
+	</Property>	
+	<Property Name="NpcFight_SpellLingCostAddP">
+		<DisplayName>术法灵气消耗加成</DisplayName>
+		<DisplayValue>{0:P}</DisplayValue>
+		<Desc>释放术法时，消耗的灵气。</Desc>
+		<PropertyType>Dan|God</PropertyType>
+		<FunctionKind>战斗属性</FunctionKind>
+		<ShowInUI>1</ShowInUI>	
+		<GenerateRandom>0</GenerateRandom>	
+		<SupportCustom>1</SupportCustom>
+	
+		<BaseValue>0.2</BaseValue>
+		<MinValue>0.001</MinValue> 
+		
+		<Skills>
+			<li Name="FightSkill" Weight="0.75" Base="1" Addion="0.05"/>
+		</Skills>
+	</Property>
+	<Property Name="NpcFight_SpellCastTimeAddP">
+		<DisplayName>术法吟唱时间加成</DisplayName>
+		<DisplayValue>{0:P}</DisplayValue>
+		<Desc>释放术法时准备所属的时间长短。</Desc>
+		<PropertyType>Dan|God</PropertyType>
+		<FunctionKind>战斗属性</FunctionKind>
+		<ShowInUI>1</ShowInUI>	
+		<GenerateRandom>0</GenerateRandom>	
+	
+		<MinValue>-0.9</MinValue> 
+		<BaseValue>1</BaseValue>
+		
+		<Skills>
+			<li Name="FightSkill" Weight="1" Base="1" Addion="0.01"/>
+			<li Name="Medicine" Weight="1" Base="0.6" Addion="0.02"/>
+		</Skills>
+	</Property>
+	<Property Name="NpcFight_SpellCoolDownAddP">
+		<DisplayName>术法冷却时间加成</DisplayName>
+		<DisplayValue>{0:P}</DisplayValue>
+		<Desc></Desc>
+		<PropertyType>Dan|God</PropertyType>
+		<FunctionKind>战斗属性</FunctionKind>
+		<ShowInUI>1</ShowInUI>	
+		<GenerateRandom>0</GenerateRandom>	
+	
+		<MinValue>-0.85</MinValue> 
+		<BaseValue>1</BaseValue>
+		<MathProperty>
+			<Value>
+				<Expression>NpcFight_SpellCoolDownAddPMath+RFS_FightSkillEX*3</Expression>
+			</Value>
+		</MathProperty>
+	</Property>
+	<Property Name="NpcFight_SpellCoolDownAddPMath">
+		<BaseValue>1</BaseValue>
+		<MinValue>-0.99</MinValue>
+		<Skills>
+			<li Name="FightSkill" Weight="1" Base="0.3" Addion="-0.015"/>
+		</Skills>
+	</Property>	
+	
+	
+	<Property Name="NpcFight_ShieldConversionRateAddP">
+		<DisplayName>灵气强度加成</DisplayName>
+		<DisplayValue>{0:P4}</DisplayValue>
+		<Desc>此人利用灵气的效率，可有效提高灵气造成伤害和抵抗伤害的能力,会影响回灵倍率，护盾与法术连击加成。</Desc>
+		<PropertyType>Dan|God</PropertyType>
+		<FunctionKind>战斗属性</FunctionKind>
+		<SupportCustom>1</SupportCustom>
+		<ShowInUI>1</ShowInUI>
+		<GenerateRandom>0</GenerateRandom>
+		<BaseValue>1</BaseValue>
+		<MinValue>0</MinValue>
+		<Skills>
+			<li Name="Barrier" Weight="0.4" Base="0" Addion="0.1"/>
+			<li Name="FightSkill" Weight="0.35" Base="0" Addion="0.1"/>
+			<li Name="Fabao" Weight="0.25" Base="0" Addion="0.1"/>
+		</Skills>
+	</Property>
+
+
+	<Property Name="RFS_FightSkillAP">
+		<DisplayName>法术穿透</DisplayName>
+		<DisplayValue>{0:P4}</DisplayValue>
+		<Desc>此人使用攻击法术可穿透的灵气护盾比例。</Desc>
+		<PropertyType>Dan|God</PropertyType>
+		<FunctionKind>战斗属性</FunctionKind>
+		<SupportCustom>1</SupportCustom>
+		<ShowInUI>1</ShowInUI>
+		<GenerateRandom>0</GenerateRandom>
+		<MaxValue>0.99</MaxValue>
+		<MinValue>0</MinValue>
+		<MathProperty>
+			<Value>
+				<Expression>(RFS_FightSkillScore/(RFS_SkillScore+10))^0.5+RFS_FightSkillAPV</Expression>
+			</Value>
+		</MathProperty>
+	</Property>
+
+	<Property Name="RFS_FightSkillAPV">
+		<BaseValue>0</BaseValue>
+		<MaxValue>1</MaxValue>
+		<MinValue>-1</MinValue>
+	</Property>
+
+	<Property Name="RFS_FightSkillRD">
+		<DisplayName>法术迸发</DisplayName>
+		<DisplayValue>{0:P4}</DisplayValue>
+		<Desc>此人使用攻击法术时，有概率再次释放(可循环)。</Desc>
+		<PropertyType>Dan|God</PropertyType>
+		<FunctionKind>战斗属性</FunctionKind>
+		<SupportCustom>1</SupportCustom>
+		<ShowInUI>1</ShowInUI>
+		<GenerateRandom>0</GenerateRandom>
+		<BaseValue>1</BaseValue>
+		<MaxValue>0.6</MaxValue>
+		<MinValue>0</MinValue>
+		<Skills>
+			<li Name="FightSkill" Weight="1" Base="1" Addion="0.006"/>
+			<li Name="Zhen" Weight="1" Base="-0.4" Addion="0.018"/>
+			<li Name="Medicine" Weight="1" Base="1" Addion="-0.01"/>
+			<li Name="Manual" Weight="1" Base="1" Addion="-0.01"/>
+		</Skills>
+	</Property>
+	<Property Name="RFS_FightSkillEX">
+		<DisplayName>五行法术爆发</DisplayName>
+		<DisplayValue>{0:P4}</DisplayValue>
+		<Desc>此人使用五行攻击法术时，产生特殊效果的概率，并且会与所处地点的五行浓度相关。</Desc>
+		<PropertyType>Dan|God</PropertyType>
+		<FunctionKind>战斗属性</FunctionKind>
+		<SupportCustom>1</SupportCustom>
+		<ShowInUI>1</ShowInUI>
+		<GenerateRandom>0</GenerateRandom>
+		<BaseValue>1</BaseValue>
+		<MaxValue>1</MaxValue>
+		<MinValue>0.2</MinValue>
+		<Skills>
+			<li Name="FightSkill" Weight="1" Base="1" Addion="0.008"/>
+			<li Name="Zhen" Weight="1" Base="1" Addion="-0.01"/>
+			<li Name="Medicine" Weight="1" Base="-0.4" Addion="0.02"/>
+			<li Name="Manual" Weight="1" Base="1" Addion="-0.01"/>
+		</Skills>
+	</Property>
+	
+	<Property Name="RFS_SkillScore">
+		<BaseValue>1</BaseValue>
+		<MaxValue>999</MaxValue>
+		<MinValue>0</MinValue>
+		<Skills>
+			<li Name="FightSkill" Weight="1" Base="1" Addion="1"/>
+			<li Name="Fabao" Weight="1" Base="1" Addion="1"/>
+			<li Name="Barrier" Weight="1" Base="1" Addion="1"/>
+			<li Name="Zhen" Weight="1" Base="1" Addion="1"/>
+			<li Name="Medicine" Weight="1" Base="1" Addion="1"/>
+			<li Name="Manual" Weight="1" Base="0" Addion="1"/>
+		</Skills>
+	</Property>
+	<Property Name="RFS_FightSkillScore">
+		<BaseValue>1</BaseValue>
+		<MaxValue>999</MaxValue>
+		<MinValue>0</MinValue>
+		<Skills>
+			<li Name="FightSkill" Weight="1" Base="0" Addion="1"/>
+		</Skills>
+	</Property>
+	<Property Name="RFS_FB1">
+		<DisplayName>法宝灵压加成</DisplayName>
+		<DisplayValue>{0:P}</DisplayValue>
+		<Desc>此人对法宝灵压的运用熟练度。</Desc>
+		<ShowInUI>1</ShowInUI>
+		<PropertyType>Dan|God</PropertyType>
+		<FunctionKind>战斗属性</FunctionKind>
+		<SupportCustom>1</SupportCustom>	
+		<GenerateRandom>0</GenerateRandom>	
+		<BaseValue>1</BaseValue>
+		<MaxValue>9</MaxValue> 
+		<MinValue>0</MinValue> 
+	</Property>
+	<Property Name="RFS_FB2">
+		<DisplayName>法宝锋锐加成</DisplayName>
+		<DisplayValue>{0:P}</DisplayValue>
+		<Desc>此人对法宝锋锐的运用熟练度。</Desc>
+		<ShowInUI>1</ShowInUI>
+		<PropertyType>Dan|God</PropertyType>
+		<FunctionKind>战斗属性</FunctionKind>
+		<SupportCustom>1</SupportCustom>	
+		<GenerateRandom>0</GenerateRandom>	
+		<BaseValue>1</BaseValue>
+		<MaxValue>9</MaxValue> 
+		<MinValue>0</MinValue> 
+	</Property>
+	<Property Name="RFS_FB3">
+		<DisplayName>法宝坚硬加成</DisplayName>
+		<DisplayValue>{0:P}</DisplayValue>
+		<Desc>此人对法宝坚硬的运用熟练度。</Desc>
+		<ShowInUI>1</ShowInUI>
+		<PropertyType>Dan|God</PropertyType>
+		<FunctionKind>战斗属性</FunctionKind>
+		<SupportCustom>1</SupportCustom>	
+		<GenerateRandom>0</GenerateRandom>	
+		<BaseValue>1</BaseValue>
+		<MaxValue>9</MaxValue> 
+		<MinValue>0</MinValue> 
+	</Property>
+	<Property Name="RFS_FB4">
+		<DisplayName>法宝灵活加成</DisplayName>
+		<DisplayValue>{0:P}</DisplayValue>
+		<Desc>此人对法宝灵活的运用熟练度。</Desc>
+		<ShowInUI>1</ShowInUI>
+		<PropertyType>Dan|God</PropertyType>
+		<FunctionKind>战斗属性</FunctionKind>
+		<SupportCustom>1</SupportCustom>	
+		<GenerateRandom>0</GenerateRandom>	
+		<BaseValue>1</BaseValue>
+		<MaxValue>9</MaxValue> 
+		<MinValue>0</MinValue> 
+	</Property>
+	<Property Name="GongMatch_JinAddV">
+		<DisplayName>金属性亲和度</DisplayName>
+		<DisplayValue>{0:P}</DisplayValue>
+		<Desc>此人对金属性灵气的亲和度，会影响功法匹配与五行法术效果。</Desc>
+		<ShowInUI>1</ShowInUI>	
+		<GenerateRandom>0</GenerateRandom>	
+		<BaseValue>0</BaseValue>
+		<MaxValue>9</MaxValue> 
+		<MinValue>-1</MinValue> 
+	</Property>
+	<Property Name="GongMatch_MuAddV">
+		<DisplayName>木属性亲和度</DisplayName>
+		<DisplayValue>{0:P}</DisplayValue>
+		<Desc>此人对木属性灵气的亲和度，会影响功法匹配与五行法术效果。</Desc>
+		<ShowInUI>1</ShowInUI>	
+		<GenerateRandom>0</GenerateRandom>	
+		<BaseValue>0</BaseValue>
+		<MaxValue>9</MaxValue> 
+		<MinValue>-1</MinValue> 
+	</Property>
+	<Property Name="GongMatch_ShuiAddV">
+		<DisplayName>水属性亲和度</DisplayName>
+		<DisplayValue>{0:P}</DisplayValue>
+		<Desc>此人对水属性灵气的亲和度，会影响功法匹配与五行法术效果。</Desc>
+		<ShowInUI>1</ShowInUI>	
+		<GenerateRandom>0</GenerateRandom>	
+		<BaseValue>0</BaseValue>
+		<MaxValue>9</MaxValue> 
+		<MinValue>-1</MinValue> 
+	</Property>
+	<Property Name="GongMatch_HuoAddV">
+		<DisplayName>火属性亲和度</DisplayName>
+		<DisplayValue>{0:P}</DisplayValue>
+		<Desc>此人对火属性灵气的亲和度，会影响功法匹配与五行法术效果。</Desc>
+		<ShowInUI>1</ShowInUI>	
+		<GenerateRandom>0</GenerateRandom>	
+		<BaseValue>0</BaseValue>
+		<MaxValue>9</MaxValue> 
+		<MinValue>-1</MinValue> 
+	</Property>
+	<Property Name="GongMatch_TuAddV">
+		<DisplayName>土属性亲和度</DisplayName>
+		<DisplayValue>{0:P}</DisplayValue>
+		<Desc>此人对土属性灵气的亲和度，会影响功法匹配与五行法术效果。</Desc>
+		<ShowInUI>1</ShowInUI>	
+		<GenerateRandom>0</GenerateRandom>	
+		<BaseValue>0</BaseValue>
+		<MaxValue>9</MaxValue> 
+		<MinValue>-1</MinValue> 
+	</Property>
+	<Property Name="GongMatch_NoneAddV">
+		<DisplayName>无属性亲和度</DisplayName>
+		<DisplayValue>{0:P}</DisplayValue>
+		<ShowInUI>0</ShowInUI>	
+		<GenerateRandom>0</GenerateRandom>	
+		<BaseValue>0</BaseValue>
+		<MaxValue>9</MaxValue> 
+		<MinValue>-1</MinValue> 
+	</Property>
+</List></Properties>

@@ -1,0 +1,201 @@
+﻿<ModifierDefs><List>
+	<Modifier Name="RFS_LW_debuff" Type="Normal">
+		<DisplayName>灵威debuff</DisplayName>
+		<Desc>法宝灵气不稳。</Desc>
+		<MaxStack>999</MaxStack>
+		<Duration>5</Duration>
+		<Display>1</Display>
+		<Properties>
+			<li Name="NpcFight_FabaoLingRecoverAddP" BAddP="-0.02"/>
+			<li Name="NpcFight_FabaoLingRecoverK" AddV="-0.3"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="RFS_RR_debuff" Type="Normal">
+		<DisplayName>柔软debuff</DisplayName>
+		<Desc>法宝被缠住了。</Desc>
+		<MaxStack>999</MaxStack>
+		<Duration>5</Duration>
+		<Display>1</Display>
+		<Properties>
+			<li Name="NpcFight_FabaoFlySpeedAddP" BAddP="-0.1"/>
+			<li Name="NpcFight_FabaoRepelDistanceAddV" BAddP="-0.01"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="RFS_FR_debuff" Type="Normal">
+		<DisplayName>受损debuff</DisplayName>
+		<Desc>法宝受损，本命物威能下降。</Desc>
+		<MaxStack>999</MaxStack>
+		<Duration>9</Duration>
+		<Display>1</Display>
+		<Skills>
+			<li Name="Fabao" Level="-1"/>
+		</Skills>
+		<Properties>
+			<li Name="NpcFight_FabaoCoolDownAddP" AddP="0.02"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="RFS_LingQiAdd" Type="Normal">
+		<DisplayName>额外灵气</DisplayName>
+		<Desc></Desc>
+		<MaxStack>10000000</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<SpecialFlags>
+			<li>FLAG_ADDTIONLINGMAX</li>
+		</SpecialFlags>
+		<Sync>1</Sync>
+	</Modifier> 
+	<Modifier Name="MY_NormalAttack" Type="Normal">
+		<DisplayName>免疫体修伤害</DisplayName>
+		<Desc></Desc>
+		<MaxStack>100</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+	</Modifier> 
+	<Modifier Name="MY_FabaoAttack" Type="Normal">
+		<DisplayName>免疫法宝伤害</DisplayName>
+		<Desc></Desc>
+		<MaxStack>100</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+	</Modifier> 
+	<Modifier Name="MY_SkillAttack" Type="Normal">
+		<DisplayName>免疫法术伤害</DisplayName>
+		<Desc></Desc>
+		<MaxStack>100</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+	</Modifier> 
+	<Modifier Name="MY_None" Type="Normal">
+		<DisplayName>免疫无属性伤害</DisplayName>
+		<Desc></Desc>
+		<MaxStack>100</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+	</Modifier> 
+	<Modifier Name="MY_Jin" Type="Normal">
+		<DisplayName>免疫金属性伤害</DisplayName>
+		<Desc></Desc>
+		<MaxStack>100</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+	</Modifier> 
+	<Modifier Name="MY_Mu" Type="Normal">
+		<DisplayName>免疫木属性伤害</DisplayName>
+		<Desc></Desc>
+		<MaxStack>100</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+	</Modifier> 
+	<Modifier Name="MY_Shui" Type="Normal">
+		<DisplayName>免疫水属性伤害</DisplayName>
+		<Desc></Desc>
+		<MaxStack>100</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+	</Modifier> 
+	<Modifier Name="MY_Huo" Type="Normal">
+		<DisplayName>免疫火属性伤害</DisplayName>
+		<Desc></Desc>
+		<MaxStack>100</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+	</Modifier> 
+	<Modifier Name="MY_Tu" Type="Normal">
+		<DisplayName>免疫土属性伤害</DisplayName>
+		<Desc></Desc>
+		<MaxStack>100</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+	</Modifier> 
+	<Modifier Name="MY_SkillLV" Type="Normal">
+		<DisplayName>免疫伤害,技能判别</DisplayName>
+		<Desc></Desc>
+		<MaxStack>20</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+	</Modifier> 
+	<Modifier Name="MY_Property" Type="Normal">
+		<DisplayName>免疫伤害,属性判别</DisplayName>
+		<Desc></Desc>
+		<MaxStack>999</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+	</Modifier> 
+
+	
+	<Modifier Name="SysFabao_Positive" Type="Normal"><!--法宝属性相生加成-->
+		<DisplayName>法宝相生</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" BAddP="0.5"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" BAddP="0.5"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" BAddP="0.5"/>
+			
+			<li Name="NpcFight_FabaoFlySpeedAddP" BAddP="0.5"/>
+			<li Name="NpcFight_FabaoTurnSpeedAddP" BAddP="0.5"/>
+			<li Name="NpcFight_FabaoTrailingLengthAddP" BAddP="0.5"/>
+			
+			<li Name="NpcFight_FabaoRepelResistanceAddV" AddV="1"/>
+			<li Name="NpcFight_FabaoRepelDistanceAddV" AddV="1"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="SysFabao_Same" Type="Normal"><!--法宝属性相同加成-->
+		<DisplayName>法宝相同</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" BAddP="0.2"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" BAddP="0.2"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" BAddP="0.2"/>
+			
+			<li Name="NpcFight_FabaoFlySpeedAddP" BAddP="0.2"/>
+			<li Name="NpcFight_FabaoTurnSpeedAddP" BAddP="0.2"/>
+			<li Name="NpcFight_FabaoTrailingLengthAddP" BAddP="0.2"/>
+			
+			<li Name="NpcFight_FabaoRepelResistanceAddV" AddV="0.4"/>
+			<li Name="NpcFight_FabaoRepelDistanceAddV" AddV="0.4"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="SysFabao_Negative" Type="Normal"><!--法宝相克加成-->
+		<DisplayName>法宝相克</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" BAddP="-0.5"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" BAddP="-0.5"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" BAddP="-0.5"/>
+			
+			<li Name="NpcFight_FabaoFlySpeedAddP" BAddP="-0.5"/>
+			<li Name="NpcFight_FabaoTurnSpeedAddP" BAddP="-0.5"/>
+			<li Name="NpcFight_FabaoTrailingLengthAddP" BAddP="-0.5"/>
+			
+			<li Name="NpcFight_FabaoRepelResistanceAddV" AddV="-1"/>
+			<li Name="NpcFight_FabaoRepelDistanceAddV" AddV="-1"/>
+		</Properties>
+	</Modifier>
+	
+</List></ModifierDefs>

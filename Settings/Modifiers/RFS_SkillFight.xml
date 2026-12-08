@@ -1,0 +1,242 @@
+﻿<ModifierDefs><List>
+	
+	<Modifier Name="RFS_SpellFix" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_SpellCastTimeAddP" AddP="-1"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="RFS_SpellLianJiBuff" Type="Normal">
+		<DisplayName>法术连击</DisplayName>
+		<Desc></Desc>
+		<MaxStack>99</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" BAddP="1"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="RFS_SpellLianJiHaveJin" Type="Normal">
+		<DisplayName>水,（金）法术连击成功,下一个水系法术增强</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>10</Duration>
+		<Display>1</Display>
+	</Modifier> 
+	<Modifier Name="RFS_SpellLianJiHaveMu" Type="Normal">
+		<DisplayName>火,（木）法术连击成功,下一个火系法术增强</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>10</Duration>
+		<Display>1</Display>
+	</Modifier>
+	<Modifier Name="RFS_SpellLianJiHaveShui" Type="Normal">
+		<DisplayName>木,（水）法术连击成功,下一个木系法术增强</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>10</Duration>
+		<Display>1</Display>
+	</Modifier>
+	<Modifier Name="RFS_SpellLianJiHaveHuo" Type="Normal">
+		<DisplayName>土,（火）法术连击成功,下一个土系法术增强</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>10</Duration>
+		<Display>1</Display>
+	</Modifier>
+	<Modifier Name="RFS_SpellLianJiHaveTu" Type="Normal">
+		<DisplayName>金,（土）法术连击成功,下一个金系法术增强</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>10</Duration>
+		<Display>1</Display>
+	</Modifier>
+	
+	<Modifier Name="RFS_SpellBaoFa1Jin" Type="Normal">
+		<DisplayName>金雷入体</DisplayName>
+		<Desc>沉默，降低防御成功率</Desc>
+		<MaxStack>9</MaxStack>
+		<Duration>1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<SpecialFlags>
+			<li>FLAG_FORBID_SKILL</li>
+		</SpecialFlags>
+		<Properties>  
+			<li Name="BodyPractice_SuperPartAddp_DefRate" AddV="-0.01"/>
+		</Properties>
+		<EffectBind>
+			<li Path="Effect/A/Prefabs/Projectiles/Legacy/LightningImpactOld"/>
+		</EffectBind>
+	</Modifier>
+	<Modifier Name="RFS_SpellBaoFa2Jin" Type="Normal">
+		<DisplayName>金斩木</DisplayName>
+		<Desc>buff结束后会造成大量伤害</Desc>
+		<MaxStack>9</MaxStack>
+		<Duration>1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<LuaClassName>RFS_SpellBaoFa2Jin</LuaClassName>
+	</Modifier>
+	<Modifier Name="RFS_SpellBaoFa3Jin" Type="Normal">
+		<DisplayName>金承土</DisplayName>
+		<Desc>增加自己的法术穿透</Desc>
+		<MaxStack>9</MaxStack>
+		<Duration>1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>  
+			<li Name="RFS_FightSkillAPV" AddV="0.008"/>
+		</Properties>
+	</Modifier>
+	<Modifier Name="RFS_SpellBaoFa1Mu" Type="Normal">
+		<DisplayName>木毒入体</DisplayName>
+		<Desc>为攻击者回复灵气，降低体修威力</Desc>
+		<LuaClassName>RFS_SpellBaoFa1Mu</LuaClassName>
+		<MaxStack>9</MaxStack>
+		<Duration>1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>  
+			<li Name="BodyPractice_SuperPartAddp_AtkPower" AddV="-0.01"/>
+		</Properties>
+	</Modifier>
+	<Modifier Name="RFS_SpellBaoFa2Mu" Type="Normal">
+		<DisplayName>木蚀土</DisplayName>
+		<Desc>降低法宝移速与击退抵抗</Desc>
+		<MaxStack>9</MaxStack>
+		<Duration>1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>  
+			<li Name="NpcFight_FabaoFlySpeedAddP" BAddP="-0.01"/>
+			<li Name="NpcFight_FabaoRepelResistanceAddV" BAddP="-0.01"/>
+		</Properties>
+	</Modifier>
+	<Modifier Name="RFS_SpellBaoFa3Mu" Type="Normal">
+		<DisplayName>木汲水</DisplayName>
+		<Desc>强化自己的法宝威力</Desc>
+		<MaxStack>9</MaxStack>
+		<Duration>1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>  
+			<li Name="NpcFight_FabaoPowerAddP" BAddP="0.023"/>
+		</Properties>
+	</Modifier>
+	<Modifier Name="RFS_SpellBaoFa1Shui" Type="Normal">
+		<DisplayName>水寒入体</DisplayName>
+		<Desc>降低移速闪避与攻速</Desc>
+		<MaxStack>9</MaxStack>
+		<Duration>1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>  
+			<li Name="NpcFight_FabaoCoolDownAddP" AddV="0.023"/>
+			<li Name="NpcFight_BaseDodgeChance" AddV="-0.01"/>
+			<li Name="MoveSpeed" AddV="-0.3"/>
+		</Properties>
+	</Modifier>
+	<Modifier Name="RFS_SpellBaoFa2Shui" Type="Normal">
+		<DisplayName>水沥火</DisplayName>
+		<Desc>降低灵气强度与法术强度</Desc>
+		<MaxStack>9</MaxStack>
+		<Duration>1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>  
+			<li Name="NpcFight_ShieldConversionRateAddP" BAddP="-0.005"/>
+			<li Name="NpcFight_SpellPowerAddP" BAddP="-0.01"/>
+		</Properties>
+		<Sync>1</Sync>
+	</Modifier>
+	<Modifier Name="RFS_SpellBaoFa3Shui" Type="Normal">
+		<DisplayName>水涤金</DisplayName>
+		<Desc>增加所有法宝额外属性</Desc>
+		<MaxStack>9</MaxStack>
+		<Duration>1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>  
+			<li Name="RFS_FB1" AddV="0.01"/>
+			<li Name="RFS_FB2" AddV="0.01"/>
+			<li Name="RFS_FB3" AddV="0.01"/>
+			<li Name="RFS_FB4" AddV="0.01"/>
+		</Properties>
+	</Modifier>
+	<Modifier Name="RFS_SpellBaoFa1Huo" Type="Normal">
+		<DisplayName>火烈入体</DisplayName>
+		<Desc>降低护盾与坚韧</Desc>
+		<MaxStack>9</MaxStack>
+		<Duration>1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>  
+			<li Name="BodyPractice_SuperPartAddp_DefPower" AddV="-0.01"/>
+			<li Name="NpcFight_ShieldConversionRate" AddV="-0.01"/>
+		</Properties>
+	</Modifier>
+	<Modifier Name="RFS_SpellBaoFa2Huo" Type="Normal">
+		<DisplayName>火灼金</DisplayName>
+		<Desc>持续烧伤</Desc>
+		<LuaClassName>RFS_SpellBaoFa2Huo</LuaClassName>
+		<MaxStack>9</MaxStack>
+		<Duration>1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<EffectBind>
+			<li Path="Effect/A/Prefabs/Projectiles/Fire/FireProjectileMega"/>
+		</EffectBind>
+	</Modifier>
+	<Modifier Name="RFS_SpellBaoFa3Huo" Type="Normal">
+		<DisplayName>火焚木</DisplayName>
+		<Desc>增加法宝回灵倍率并降低灵气上限</Desc>
+		<MaxStack>9</MaxStack>
+		<Duration>1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>  
+			<li Name="NpcFight_FabaoLingRecoverK" AddV="0.6"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" BAddP="-0.01"/>
+		</Properties>
+	</Modifier>
+	<Modifier Name="RFS_SpellBaoFa1Tu" Type="Normal">
+		<DisplayName>土魇入体</DisplayName>
+		<Desc>增加真气消耗与法术消耗</Desc>
+		<MaxStack>9</MaxStack>
+		<Duration>1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>  
+			<li Name="BodyPratice_SuperPartCostAddP" AddV="0.02"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddV="0.02"/>
+		</Properties>
+	</Modifier>
+	<Modifier Name="RFS_SpellBaoFa2Tu" Type="Normal">
+		<DisplayName>土覆水</DisplayName>
+		<Desc>禁止回灵</Desc>
+		<MaxStack>9</MaxStack>
+		<Duration>1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<SpecialFlags>
+			<li>FLAG_FORBID_SKILL</li>
+		</SpecialFlags>
+	</Modifier>
+	<Modifier Name="RFS_SpellBaoFa3Tu" Type="Normal">
+		<DisplayName>土印火</DisplayName>
+		<Desc>增加自己灵气强度与护盾</Desc>
+		<MaxStack>9</MaxStack>
+		<Duration>1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>  
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.01"/>
+			<li Name="NpcFight_ShieldConversionRate" AddV="0.01"/>
+		</Properties>
+	</Modifier>
+</List></ModifierDefs>

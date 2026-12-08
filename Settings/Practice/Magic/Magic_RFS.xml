@@ -1,0 +1,30 @@
+﻿<Magics><List>	
+
+  <Magic Name="NMM_TianYanWuXin" Type="Class">
+		<DisplayName>天衍五行</DisplayName>
+		<Desc>进入打坐状态，不断念诵无上真经，随着时间的推移，可以缓慢增加特定的五行亲和度。地区五行值越高，而灵气浓度越低，则亲和度增加越快。无属性功法外，其他属性功法衍化其他五行会变慢。</Desc>
+		<Icon>res\Sprs\ui\icon_ruding01</Icon>
+		<SelectMode>Single</SelectMode>
+		<CheckTag>Practice</CheckTag>
+		<SelectTarget>Point|InLight|WorkPractice|Walkable</SelectTarget>
+		<Param1>12</Param1>
+		<Ani>dazuo</Ani>
+		<TargetDesc>选择一个进行吐纳的地点</TargetDesc>
+		<ClassName>NMM_TianYanWuXin</ClassName>
+	</Magic>
+  
+  <Magic Name="RFS_HuFa" Type="Class">
+		<DisplayName>大能护法</DisplayName>
+		<Desc>进入打坐状态，保护周围的内门弟子不会被打断。</Desc>
+		<Icon>res\Sprs\ui\icon_ruding01</Icon>
+		<SelectMode>Single</SelectMode>
+		<CheckTag>Practice</CheckTag>
+		<SelectTarget>Point|InLight|WorkPractice|Walkable</SelectTarget>
+		<Param1>12</Param1>
+		<Ani>dazuo</Ani>
+		<TargetDesc>选择一个进行护法的地点（弟子周围）</TargetDesc>
+		<ClassName>NMM_HuFa</ClassName>
+	</Magic>
+  
+
+</List></Magics>

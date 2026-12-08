@@ -1,0 +1,11 @@
+﻿<MoodDefs><List>
+	
+	<Mood Name="RFS_TheEnemy">
+		<DisplayName>动态难度</DisplayName>
+		<Desc>动态难度mod标记</Desc>
+		<StoryDesc>这个人被标记了</StoryDesc>
+		<MaxStack>1</MaxStack>
+		<Value>0</Value>
+		<Duration>0</Duration>
+	</Mood>
+</List></MoodDefs>

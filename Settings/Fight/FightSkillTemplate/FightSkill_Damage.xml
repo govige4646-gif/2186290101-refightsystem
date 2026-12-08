@@ -1,0 +1,339 @@
+﻿<FightSkills><List>
+	
+	<Skill Name="DamageSkill_1">
+		<DisplayName>先天罡气</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>None</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>0.5</SingTime>
+		<CD>5</CD>
+		<LingCost>200</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>75</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		
+		<Shape>Missile</Shape>
+		<SelectType>Target</SelectType>
+		<MissileEffect>26</MissileEffect>
+		<HitEffect>61</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>0</p1>
+			<p2>0</p2>
+			<p3>0</p3>
+			<p4>0</p4>
+		</Missile>
+	</Skill>
+	
+	<Skill Name="DamageSkill_2">
+		<DisplayName>烈焰决</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>Huo</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>2</SingTime>
+		<CastTime>-2</CastTime>
+		<CD>30</CD>
+		<LingCost>1200</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>600</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		<Icon>Skill/lyj.png</Icon>
+		
+		<Shape>Single</Shape>
+		<SelectType>Target</SelectType>
+		<HitEffect>39</HitEffect>
+	</Skill>
+	
+	<Skill Name="DamageSkill_3">
+		<DisplayName>庚金神雷</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>Jin</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>0.1</SingTime>
+		<CD>1</CD>
+		<LingCost>150</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>45</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		<Icon>Skill/xjsl.png</Icon>
+		
+		<Shape>Missile</Shape>
+		<SelectType>Target</SelectType>
+		<MissileEffect>20</MissileEffect>
+		<HitEffect>56</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>0</p1>
+			<p2>0</p2>
+			<p3>0</p3>
+			<p4>0</p4>
+		</Missile>
+	</Skill>
+	
+	<Skill Name="DamageSkill_4">
+		<DisplayName>元磁灭绝神光</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>None</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>1</SingTime>
+		<CastTime>-1</CastTime>
+		<CD>10</CD>
+		<LingCost>800</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>400</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		<Icon>Skill/ycmjsg.png</Icon>
+		
+		<Shape>Missile</Shape>
+		<SelectType>Target</SelectType>
+		<MissileEffect>26</MissileEffect>
+		<HitEffect>61</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>0</p1>
+			<p2>0</p2>
+			<p3>0</p3>
+			<p4>0</p4>
+		</Missile>
+	</Skill>
+	
+	
+	<Skill Name="DamageSkill_Gong4_1"><!--伤害技能基础模板 --> 
+		<DisplayName>玉清太虚神雷</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>None</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>3</SingTime>
+		<CastTime>-3</CastTime>
+		<CD>45</CD>
+		<LingCost>1200</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>245</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		<Icon>Skill/yqtxsl.png</Icon>
+		
+		<Shape>Missile</Shape>
+		<SelectType>AllNpc</SelectType>
+		<MissileEffect>18</MissileEffect>
+		<HitEffect>56</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>1</p1>
+			<p2>0</p2>
+			<p3>1</p3>
+			<p4>0</p4>
+		</Missile>
+	</Skill>
+	<Skill Name="DamageSkill_Gong7_1"><!--伤害技能基础模板 --> 
+		<DisplayName>斩念剑</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>None</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>5</SingTime>
+		<CastTime>-6</CastTime>
+		<CD>300</CD>
+		<LingCost>15000</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>3300</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		<Icon>Skill/znj.png</Icon>
+		
+		<Shape>Single</Shape>
+		<SelectType>LowLing</SelectType>
+		<HitEffect>42</HitEffect>
+	</Skill>
+
+	<Skill Name="FightSkill_God_Damage1">
+		<DisplayName>御龙啸</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>Jin</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>0.1</SingTime>
+		<CD>1</CD>
+		<LingCost>50</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>75</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		
+		<Shape>Missile</Shape>
+		<SelectType>Target</SelectType>
+		<MissileEffect>20</MissileEffect>
+		<HitEffect>56</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>0</p1>
+			<p2>0</p2>
+			<p3>0</p3>
+			<p4>0</p4>
+		</Missile>
+	</Skill>
+	
+	<Skill Name="FightSkill_God_Damage2"><!--伤害技能基础模板 --> 
+		<DisplayName>七杀戮魔神雷</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>None</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>3</SingTime>
+		<CastTime>-3</CastTime>
+		<CD>45</CD>
+		<LingCost>200</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>300</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		
+		<Shape>Missile</Shape>
+		<SelectType>AllNpc</SelectType>
+		<MissileEffect>30</MissileEffect>
+		<HitEffect>51</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>1</p1>
+			<p2>0</p2>
+			<p3>1</p3>
+			<p4>0</p4>
+		</Missile>
+	</Skill>
+	
+	<Skill Name="FightSkill_God_Health1"><!--恢复技能基础模板 --> 
+		<DisplayName>万花咒</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Health</Kind>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>5</SingTime>
+		<CastTime>-5</CastTime>
+		<CD>80</CD>
+		<LingCost>50</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng7</CastAni>
+		<Value>400</Value>
+		<TargetCamp>Friendly</TargetCamp>
+		
+		<Shape>Single</Shape>
+		<SelectType>Self</SelectType>
+		<HitEffect>48</HitEffect>
+	</Skill>
+	
+	<Skill Name="FightSkill_God_Health2"><!--恢复技能基础模板 --> 
+		<DisplayName>宁静</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Health</Kind>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>9</SingTime>
+		<CastTime>-9</CastTime>
+		<CD>240</CD>
+		<LingCost>70</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng7</CastAni>
+		<Value>250</Value>
+		<TargetCamp>Friendly</TargetCamp>
+		
+		<Shape>Single</Shape>
+		<SelectType>AllNpc</SelectType>
+		<HitEffect>66</HitEffect>
+	</Skill>
+	
+	<Skill Name="HealthSkill_Gong1_1"><!--恢复技能基础模板 --> 
+		<DisplayName>天水化伤术</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Health</Kind>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>9</SingTime>
+		<CastTime>-9</CastTime>
+		<CD>240</CD>
+		<LingCost>700</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng7</CastAni>
+		<Value>200</Value>
+		<TargetCamp>Friendly</TargetCamp>
+		
+		<Shape>Single</Shape>
+		<SelectType>AllNpc</SelectType>
+		<HitEffect>66</HitEffect>
+	</Skill>
+	
+	<Skill Name="HealthSkill_Gong1_2"><!--恢复技能基础模板 --> 
+		<DisplayName>天一真法</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Health</Kind>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>15</SingTime>
+		<CastTime>-15</CastTime>
+		<CD>1200</CD>
+		<LingCost>600</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng7</CastAni>
+		<Value>600</Value>
+		<TargetCamp>Friendly</TargetCamp>
+		
+		<Shape>Single</Shape>
+		<SelectType>AllNpc</SelectType>
+		<HitEffect>66</HitEffect>
+	</Skill>
+	
+	<Skill Name="HealthSkill_Gong4_1"><!--恢复技能基础模板 --> 
+		<DisplayName>回春诀</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Health</Kind>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>5</SingTime>
+		<CastTime>-5</CastTime>
+		<CD>80</CD>
+		<LingCost>500</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng7</CastAni>
+		<Value>300</Value>
+		<TargetCamp>Friendly</TargetCamp>
+		
+		<Shape>Single</Shape>
+		<SelectType>Self</SelectType>
+		<HitEffect>48</HitEffect>
+	</Skill>
+	<Skill Name="HealthSkill_Gong9_1"><!--恢复技能基础模板 --> 
+		<DisplayName>轮回逆转</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Health</Kind>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>12</SingTime>
+		<CastTime>-12</CastTime>
+		<CD>360</CD>
+		<LingCost>200</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng7</CastAni>
+		<Value>1500</Value>
+		<TargetCamp>Friendly</TargetCamp>
+		
+		<Shape>Single</Shape>
+		<SelectType>Self</SelectType>
+		<HitEffect>48</HitEffect>
+	</Skill>
+	
+	<Skill Name="HealthSkill_Gong9_2"><!--恢复技能基础模板 --> 
+		<DisplayName>轮回逆转·秘</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Health</Kind>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>12</SingTime>
+		<CastTime>-12</CastTime>
+		<CD>360</CD>
+		<LingCost>200</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng7</CastAni>
+		<Value>3000</Value>
+		<TargetCamp>Friendly</TargetCamp>
+		
+		<Shape>Single</Shape>
+		<SelectType>LowLing</SelectType>
+		<HitEffect>48</HitEffect>
+	</Skill>
+
+</List></FightSkills>
